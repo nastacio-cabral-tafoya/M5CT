@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="M5CT/M5CT.vcxproj" Id="7cd771d1-22a1-4784-93ec-e7d0f5e40b90" />
+</Solution>
